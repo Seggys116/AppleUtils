@@ -73,6 +73,7 @@ jobs:
     name: macOS universal (signed and notarized)
     needs: check-tag
     runs-on: macos-latest
+    environment: release
     steps:
       - uses: actions/checkout@v7
 
